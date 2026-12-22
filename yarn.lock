@@ -1171,9 +1171,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-hetzner-vps-cli@npm:0.1.101":
-  version: 0.1.101
-  resolution: "@goldstack/template-hetzner-vps-cli@npm:0.1.101"
+"@goldstack/template-hetzner-vps-cli@npm:0.1.102":
+  version: 0.1.102
+  resolution: "@goldstack/template-hetzner-vps-cli@npm:0.1.102"
   dependencies:
     "@aws-sdk/client-iam": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1184,7 +1184,7 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
-    "@goldstack/utils-s3-deployment": "npm:0.5.89"
+    "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@goldstack/utils-terraform": "npm:0.4.106"
     "@goldstack/utils-terraform-aws": "npm:0.4.111"
@@ -1194,7 +1194,7 @@ __metadata:
   bin:
     template: ./bin/template
     template-email-send: ./bin/template
-  checksum: 10/961681bc9f0c37570cd0c73bbb73616666ca99ff0a47ead779c5537cdb04b02f43e8b419e259ec3b089eba2a4179a53a76229fc97d5e2d07c3d38e350d226204
+  checksum: 10/cb0a7aab9a00b5b990e4df46f1054832a5c431da04f0ec55552b23d13cecae54f75e227cc7164e62ef0e6a60eea5e6352a46184e9edc68274caf3f9df88989b2
   languageName: node
   linkType: hard
 
@@ -1314,16 +1314,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-s3-deployment@npm:0.5.89":
-  version: 0.5.89
-  resolution: "@goldstack/utils-s3-deployment@npm:0.5.89"
+"@goldstack/utils-s3-deployment@npm:0.5.90":
+  version: 0.5.90
+  resolution: "@goldstack/utils-s3-deployment@npm:0.5.90"
   dependencies:
     "@goldstack/infra-aws": "npm:0.4.84"
     "@goldstack/utils-aws-cli": "npm:0.4.86"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-docker": "npm:0.4.54"
     "@goldstack/utils-sh": "npm:0.5.52"
-  checksum: 10/8635debe7bc01e82b9ac7a62123dd7998529b5d88e8b170ce26146c7820d7b54c1315663df1cb7fc4a641ffb1dcee4371af8e9a0d6ee32fe937ae5e832c40f96
+  checksum: 10/2221b45a9f0233ddce79a2194b441e4c1ed94607f76453a848c8f35bda7969e021a5c978378a7621c14915b6bc2dd065e08f097b9bf052fdab2730c2baa4f440
   languageName: node
   linkType: hard
 
@@ -4293,7 +4293,7 @@ __metadata:
   resolution: "hetzner-vps-1@workspace:packages/hetzner-vps-1"
   dependencies:
     "@goldstack/template-hetzner-vps": "npm:0.1.93"
-    "@goldstack/template-hetzner-vps-cli": "npm:0.1.101"
+    "@goldstack/template-hetzner-vps-cli": "npm:0.1.102"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"

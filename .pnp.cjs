@@ -1704,20 +1704,20 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-hetzner-vps-cli", [\
-      ["npm:0.1.101", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-cli-npm-0.1.101-2c4da1bdc9-961681bc9f.zip/node_modules/@goldstack/template-hetzner-vps-cli/",\
+      ["npm:0.1.102", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-cli-npm-0.1.102-faa9ed4515-cb0a7aab9a.zip/node_modules/@goldstack/template-hetzner-vps-cli/",\
         "packageDependencies": [\
           ["@aws-sdk/client-iam", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
           ["@aws-sdk/s3-request-presigner", "npm:3.1175.0"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
           ["@goldstack/template-hetzner-vps", "npm:0.1.93"],\
-          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.101"],\
+          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.102"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config", "npm:0.4.56"],\
-          ["@goldstack/utils-s3-deployment", "npm:0.5.89"],\
+          ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@goldstack/utils-terraform", "npm:0.4.106"],\
           ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
@@ -1835,14 +1835,14 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-s3-deployment", [\
-      ["npm:0.5.89", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-s3-deployment-npm-0.5.89-9ac8ec0ddf-8635debe7b.zip/node_modules/@goldstack/utils-s3-deployment/",\
+      ["npm:0.5.90", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-s3-deployment-npm-0.5.90-8a0cc8bdf8-2221b45a9f.zip/node_modules/@goldstack/utils-s3-deployment/",\
         "packageDependencies": [\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
           ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-docker", "npm:0.4.54"],\
-          ["@goldstack/utils-s3-deployment", "npm:0.5.89"],\
+          ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"]\
         ],\
         "linkType": "HARD"\
@@ -5261,7 +5261,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./packages/hetzner-vps-1/",\
         "packageDependencies": [\
           ["@goldstack/template-hetzner-vps", "npm:0.1.93"],\
-          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.101"],\
+          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.102"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@swc/core", "virtual:597045c1efe9d47bfbc154a42154773943e2d27cd2f7c6b6589d9ac6b9de7889616fd93ed452da5dec67eb71a3c2f696407bc4821b4030d0d0ae4764dcf8a120#npm:1.16.30"],\
           ["@swc/jest", "virtual:597045c1efe9d47bfbc154a42154773943e2d27cd2f7c6b6589d9ac6b9de7889616fd93ed452da5dec67eb71a3c2f696407bc4821b4030d0d0ae4764dcf8a120#npm:0.2.39"],\
