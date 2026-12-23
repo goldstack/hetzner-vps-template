@@ -1683,45 +1683,45 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-hetzner-vps", [\
-      ["npm:0.1.93", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-npm-0.1.93-b435d61a17-42aa413e93.zip/node_modules/@goldstack/template-hetzner-vps/",\
+      ["npm:0.1.94", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-npm-0.1.94-a9516ec98d-e784f2e6d9.zip/node_modules/@goldstack/template-hetzner-vps/",\
         "packageDependencies": [\
           ["@aws-sdk/credential-providers", "npm:3.1175.0"],\
           ["@aws-sdk/types", "npm:3.975.1"],\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
           ["@goldstack/infra-hetzner", "npm:0.1.53"],\
-          ["@goldstack/template-hetzner-vps", "npm:0.1.93"],\
+          ["@goldstack/template-hetzner-vps", "npm:0.1.94"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config-embedded", "npm:0.5.57"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
           ["uuid", "npm:11.1.1"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/template-hetzner-vps-cli", [\
-      ["npm:0.1.102", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-cli-npm-0.1.102-faa9ed4515-cb0a7aab9a.zip/node_modules/@goldstack/template-hetzner-vps-cli/",\
+      ["npm:0.1.103", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-cli-npm-0.1.103-6aad601ec2-2691112bc2.zip/node_modules/@goldstack/template-hetzner-vps-cli/",\
         "packageDependencies": [\
           ["@aws-sdk/client-iam", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
           ["@aws-sdk/s3-request-presigner", "npm:3.1175.0"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-hetzner-vps", "npm:0.1.93"],\
-          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.102"],\
+          ["@goldstack/template-hetzner-vps", "npm:0.1.94"],\
+          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.103"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-package-config", "npm:0.4.56"],\
           ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
-          ["@goldstack/utils-terraform-hetzner", "npm:0.1.90"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
+          ["@goldstack/utils-terraform-hetzner", "npm:0.1.91"],\
           ["source-map-support", "npm:0.5.21"],\
           ["yargs", "npm:17.7.2"]\
         ],\
@@ -1866,8 +1866,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform", [\
-      ["npm:0.4.106", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.106-c0abc6436a-4c78bd8a6a.zip/node_modules/@goldstack/utils-terraform/",\
+      ["npm:0.4.107", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.107-fc7084fc4d-9cccd4227a.zip/node_modules/@goldstack/utils-terraform/",\
         "packageDependencies": [\
           ["@goldstack/infra", "npm:0.4.54"],\
           ["@goldstack/infra-aws", "npm:0.4.84"],\
@@ -1876,7 +1876,7 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
           ["dotenv", "npm:17.3.1"],\
           ["json-stable-stringify", "npm:1.0.1"],\
           ["yargs", "npm:17.7.2"]\
@@ -1885,8 +1885,8 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform-aws", [\
-      ["npm:0.4.111", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.111-4591dae989-3b169879d5.zip/node_modules/@goldstack/utils-terraform-aws/",\
+      ["npm:0.4.112", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.112-2d33ee5728-09c251f2dc.zip/node_modules/@goldstack/utils-terraform-aws/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
@@ -1897,24 +1897,24 @@ const RAW_RUNTIME_STATE =
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"]\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/utils-terraform-hetzner", [\
-      ["npm:0.1.90", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-hetzner-npm-0.1.90-d3bb2e9bc2-1722d768de.zip/node_modules/@goldstack/utils-terraform-hetzner/",\
+      ["npm:0.1.91", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-hetzner-npm-0.1.91-187c627076-57bc357688.zip/node_modules/@goldstack/utils-terraform-hetzner/",\
         "packageDependencies": [\
           ["@goldstack/infra-hetzner", "npm:0.1.53"],\
           ["@goldstack/utils-config", "npm:0.4.54"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
           ["@goldstack/utils-package", "npm:0.4.56"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.106"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.111"],\
-          ["@goldstack/utils-terraform-hetzner", "npm:0.1.90"]\
+          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
+          ["@goldstack/utils-terraform-hetzner", "npm:0.1.91"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -5260,8 +5260,8 @@ const RAW_RUNTIME_STATE =
       ["workspace:packages/hetzner-vps-1", {\
         "packageLocation": "./packages/hetzner-vps-1/",\
         "packageDependencies": [\
-          ["@goldstack/template-hetzner-vps", "npm:0.1.93"],\
-          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.102"],\
+          ["@goldstack/template-hetzner-vps", "npm:0.1.94"],\
+          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.103"],\
           ["@goldstack/utils-sh", "npm:0.5.52"],\
           ["@swc/core", "virtual:597045c1efe9d47bfbc154a42154773943e2d27cd2f7c6b6589d9ac6b9de7889616fd93ed452da5dec67eb71a3c2f696407bc4821b4030d0d0ae4764dcf8a120#npm:1.16.30"],\
           ["@swc/jest", "virtual:597045c1efe9d47bfbc154a42154773943e2d27cd2f7c6b6589d9ac6b9de7889616fd93ed452da5dec67eb71a3c2f696407bc4821b4030d0d0ae4764dcf8a120#npm:0.2.39"],\

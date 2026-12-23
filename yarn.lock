@@ -1171,36 +1171,36 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/template-hetzner-vps-cli@npm:0.1.102":
-  version: 0.1.102
-  resolution: "@goldstack/template-hetzner-vps-cli@npm:0.1.102"
+"@goldstack/template-hetzner-vps-cli@npm:0.1.103":
+  version: 0.1.103
+  resolution: "@goldstack/template-hetzner-vps-cli@npm:0.1.103"
   dependencies:
     "@aws-sdk/client-iam": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
     "@aws-sdk/s3-request-presigner": "npm:^3.1175.0"
     "@goldstack/infra-aws": "npm:0.4.84"
-    "@goldstack/template-hetzner-vps": "npm:0.1.93"
+    "@goldstack/template-hetzner-vps": "npm:0.1.94"
     "@goldstack/utils-cli": "npm:0.3.41"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config": "npm:0.4.56"
     "@goldstack/utils-s3-deployment": "npm:0.5.90"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
-    "@goldstack/utils-terraform-hetzner": "npm:0.1.90"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
+    "@goldstack/utils-terraform-hetzner": "npm:0.1.91"
     source-map-support: "npm:^0.5.21"
     yargs: "npm:^17"
   bin:
     template: ./bin/template
     template-email-send: ./bin/template
-  checksum: 10/cb0a7aab9a00b5b990e4df46f1054832a5c431da04f0ec55552b23d13cecae54f75e227cc7164e62ef0e6a60eea5e6352a46184e9edc68274caf3f9df88989b2
+  checksum: 10/2691112bc21db8a0d592d3a120ab1f83ccf7e0ca27bd6fad6e772b19cbd56c083c106efa04db433397299594729f1a628fc43a3cd0e3ce86fbd33459c14d0204
   languageName: node
   linkType: hard
 
-"@goldstack/template-hetzner-vps@npm:0.1.93":
-  version: 0.1.93
-  resolution: "@goldstack/template-hetzner-vps@npm:0.1.93"
+"@goldstack/template-hetzner-vps@npm:0.1.94":
+  version: 0.1.94
+  resolution: "@goldstack/template-hetzner-vps@npm:0.1.94"
   dependencies:
     "@aws-sdk/credential-providers": "npm:^3.1175.0"
     "@aws-sdk/types": "npm:^3.975.1"
@@ -1211,10 +1211,10 @@ __metadata:
     "@goldstack/utils-esbuild": "npm:0.5.34"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-package-config-embedded": "npm:0.5.57"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
     uuid: "npm:11"
-  checksum: 10/42aa413e93a53448ac589c36132e31650851a81f1e36b5356f9dcb48a0b78bbb1234757e9abada2d5a07536a2195ed36204d09785a867a9ed00292be634f752c
+  checksum: 10/e784f2e6d9a8dd996f6142c265e1c8d78bd7a337246fddb561a920aa7324397fb5931a406473b4447694a3e12c69221a458d40fc5f518486ea9aef30f6ee8dbd
   languageName: node
   linkType: hard
 
@@ -1343,9 +1343,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-aws@npm:0.4.111":
-  version: 0.4.111
-  resolution: "@goldstack/utils-terraform-aws@npm:0.4.111"
+"@goldstack/utils-terraform-aws@npm:0.4.112":
+  version: 0.4.112
+  resolution: "@goldstack/utils-terraform-aws@npm:0.4.112"
   dependencies:
     "@aws-sdk/client-dynamodb": "npm:^3.1175.0"
     "@aws-sdk/client-s3": "npm:^3.1175.0"
@@ -1356,29 +1356,29 @@ __metadata:
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-  checksum: 10/3b169879d585e021670453a0a0c180449f3a56ca8f99ef6ad9fa9362bd19c8a8fe24585671944c2a7cb82fe18927458aed093277bbd2a208ef0396aa38d8c370
+    "@goldstack/utils-terraform": "npm:0.4.107"
+  checksum: 10/09c251f2dc74b9a5b962d4adff3c48910f6463e9a0a9255528cd4a459ef76591c0e88cdedb6538dd109573a48c57c7ddc381ccc2109ed79cb61ae660a19d6dc2
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform-hetzner@npm:0.1.90":
-  version: 0.1.90
-  resolution: "@goldstack/utils-terraform-hetzner@npm:0.1.90"
+"@goldstack/utils-terraform-hetzner@npm:0.1.91":
+  version: 0.1.91
+  resolution: "@goldstack/utils-terraform-hetzner@npm:0.1.91"
   dependencies:
     "@goldstack/infra-hetzner": "npm:0.1.53"
     "@goldstack/utils-config": "npm:0.4.54"
     "@goldstack/utils-log": "npm:0.3.44"
     "@goldstack/utils-package": "npm:0.4.56"
     "@goldstack/utils-sh": "npm:0.5.52"
-    "@goldstack/utils-terraform": "npm:0.4.106"
-    "@goldstack/utils-terraform-aws": "npm:0.4.111"
-  checksum: 10/1722d768dec07181033179af8341c6089c5ec7095573661690184b62c4a16120b90eed28a6801d70310055e11ee140f59ce087207b7ffa20d52dfe2efb9c40b0
+    "@goldstack/utils-terraform": "npm:0.4.107"
+    "@goldstack/utils-terraform-aws": "npm:0.4.112"
+  checksum: 10/57bc3576884ca9dfabfa9706d5bf3355ed5bdf1911f35a8e31cbab7412b14495db54d341bfdb1160e1861c1afd21201619f935618e47f7315e7ee630d1d84814
   languageName: node
   linkType: hard
 
-"@goldstack/utils-terraform@npm:0.4.106":
-  version: 0.4.106
-  resolution: "@goldstack/utils-terraform@npm:0.4.106"
+"@goldstack/utils-terraform@npm:0.4.107":
+  version: 0.4.107
+  resolution: "@goldstack/utils-terraform@npm:0.4.107"
   dependencies:
     "@goldstack/infra": "npm:0.4.54"
     "@goldstack/infra-aws": "npm:0.4.84"
@@ -1390,7 +1390,7 @@ __metadata:
     dotenv: "npm:^17.3.1"
     json-stable-stringify: "npm:^1.0.1"
     yargs: "npm:^17"
-  checksum: 10/4c78bd8a6a3d3250cff7c64f3b56b9d209387818226cd971eef98157f08a8930976a0b92f87440396eacc40b62e7d9bca58f5e4d6ba8fc7a0d637b6b073ee6b9
+  checksum: 10/9cccd4227a2956156e1a43a055aa3b2fe11b8d5c4b8d9ea1e03db7c0e00cf9d006574cdb16775d03274b5bde963b160382e65c26cc6ae24d4733aec4ee0460c8
   languageName: node
   linkType: hard
 
@@ -4292,8 +4292,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "hetzner-vps-1@workspace:packages/hetzner-vps-1"
   dependencies:
-    "@goldstack/template-hetzner-vps": "npm:0.1.93"
-    "@goldstack/template-hetzner-vps-cli": "npm:0.1.102"
+    "@goldstack/template-hetzner-vps": "npm:0.1.94"
+    "@goldstack/template-hetzner-vps-cli": "npm:0.1.103"
     "@goldstack/utils-sh": "npm:0.5.52"
     "@swc/core": "npm:^1.16.30"
     "@swc/jest": "npm:^0.2.39"
