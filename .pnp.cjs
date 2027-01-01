@@ -34,7 +34,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./",\
         "packageDependencies": [\
           ["@biomejs/biome", "npm:2.3.5"],\
-          ["@goldstack/nodemonx", "npm:0.4.54"],\
+          ["@goldstack/nodemonx", "npm:0.4.55"],\
           ["@goldstack/utils-typescript-references", "npm:0.3.40"],\
           ["@types/jest", "npm:30.0.0"],\
           ["@types/node", "npm:25.0.3"],\
@@ -1623,30 +1623,30 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/infra", [\
-      ["npm:0.4.54", {\
-        "packageLocation": "./.yarn/cache/@goldstack-infra-npm-0.4.54-6e39b71e91-fbf61b6a89.zip/node_modules/@goldstack/infra/",\
+      ["npm:0.4.55", {\
+        "packageLocation": "./.yarn/cache/@goldstack-infra-npm-0.4.55-bfa38e5508-058bdb96e5.zip/node_modules/@goldstack/infra/",\
         "packageDependencies": [\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"]\
+          ["@goldstack/utils-sh", "npm:0.5.53"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/infra-aws", [\
-      ["npm:0.4.84", {\
-        "packageLocation": "./.yarn/cache/@goldstack-infra-aws-npm-0.4.84-5163ac917d-60479f2a3c.zip/node_modules/@goldstack/infra-aws/",\
+      ["npm:0.4.85", {\
+        "packageLocation": "./.yarn/cache/@goldstack-infra-aws-npm-0.4.85-9be7e4248b-522fe36902.zip/node_modules/@goldstack/infra-aws/",\
         "packageDependencies": [\
           ["@aws-sdk/client-sts", "npm:3.1175.0"],\
           ["@aws-sdk/credential-providers", "npm:3.1175.0"],\
           ["@aws-sdk/types", "npm:3.975.1"],\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/infra-aws", "npm:0.4.85"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
           ["axios", "npm:1.23.0"],\
           ["handlebars", "npm:4.7.10"]\
         ],\
@@ -1654,15 +1654,15 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/infra-hetzner", [\
-      ["npm:0.1.53", {\
-        "packageLocation": "./.yarn/cache/@goldstack-infra-hetzner-npm-0.1.53-d6b10aaa2e-2d3b0f9eee.zip/node_modules/@goldstack/infra-hetzner/",\
+      ["npm:0.1.54", {\
+        "packageLocation": "./.yarn/cache/@goldstack-infra-hetzner-npm-0.1.54-b6e72149d6-2d8b7f48be.zip/node_modules/@goldstack/infra-hetzner/",\
         "packageDependencies": [\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/infra-hetzner", "npm:0.1.53"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/infra-hetzner", "npm:0.1.54"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
           ["axios", "npm:1.23.0"],\
           ["handlebars", "npm:4.7.10"]\
         ],\
@@ -1670,12 +1670,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/nodemonx", [\
-      ["npm:0.4.54", {\
-        "packageLocation": "./.yarn/cache/@goldstack-nodemonx-npm-0.4.54-a21efdab72-fd62d184e5.zip/node_modules/@goldstack/nodemonx/",\
+      ["npm:0.4.55", {\
+        "packageLocation": "./.yarn/cache/@goldstack-nodemonx-npm-0.4.55-31919893aa-3394a3d7b4.zip/node_modules/@goldstack/nodemonx/",\
         "packageDependencies": [\
-          ["@goldstack/nodemonx", "npm:0.4.54"],\
+          ["@goldstack/nodemonx", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
           ["minimatch", "npm:11.0.10"],\
           ["node-watch", "npm:0.6.4"]\
         ],\
@@ -1683,45 +1683,45 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/template-hetzner-vps", [\
-      ["npm:0.1.94", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-npm-0.1.94-a9516ec98d-e784f2e6d9.zip/node_modules/@goldstack/template-hetzner-vps/",\
+      ["npm:0.1.95", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-npm-0.1.95-74f9376b7e-c8dcc826d8.zip/node_modules/@goldstack/template-hetzner-vps/",\
         "packageDependencies": [\
           ["@aws-sdk/credential-providers", "npm:3.1175.0"],\
           ["@aws-sdk/types", "npm:3.975.1"],\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/infra-hetzner", "npm:0.1.53"],\
-          ["@goldstack/template-hetzner-vps", "npm:0.1.94"],\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/infra-aws", "npm:0.4.85"],\
+          ["@goldstack/infra-hetzner", "npm:0.1.54"],\
+          ["@goldstack/template-hetzner-vps", "npm:0.1.95"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-esbuild", "npm:0.5.34"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-package-config-embedded", "npm:0.5.57"],\
-          ["@goldstack/utils-terraform", "npm:0.4.107"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-package-config-embedded", "npm:0.5.58"],\
+          ["@goldstack/utils-terraform", "npm:0.4.108"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.113"],\
           ["uuid", "npm:11.1.1"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/template-hetzner-vps-cli", [\
-      ["npm:0.1.103", {\
-        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-cli-npm-0.1.103-6aad601ec2-2691112bc2.zip/node_modules/@goldstack/template-hetzner-vps-cli/",\
+      ["npm:0.1.104", {\
+        "packageLocation": "./.yarn/cache/@goldstack-template-hetzner-vps-cli-npm-0.1.104-f7250158b1-8ca5fde267.zip/node_modules/@goldstack/template-hetzner-vps-cli/",\
         "packageDependencies": [\
           ["@aws-sdk/client-iam", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
           ["@aws-sdk/s3-request-presigner", "npm:3.1175.0"],\
-          ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/template-hetzner-vps", "npm:0.1.94"],\
-          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.103"],\
+          ["@goldstack/infra-aws", "npm:0.4.85"],\
+          ["@goldstack/template-hetzner-vps", "npm:0.1.95"],\
+          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.104"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-package-config", "npm:0.4.56"],\
-          ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.107"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
-          ["@goldstack/utils-terraform-hetzner", "npm:0.1.91"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-package-config", "npm:0.4.57"],\
+          ["@goldstack/utils-s3-deployment", "npm:0.5.91"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
+          ["@goldstack/utils-terraform", "npm:0.4.108"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.113"],\
+          ["@goldstack/utils-terraform-hetzner", "npm:0.1.92"],\
           ["source-map-support", "npm:0.5.21"],\
           ["yargs", "npm:17.7.2"]\
         ],\
@@ -1729,15 +1729,15 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-aws-cli", [\
-      ["npm:0.4.86", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-aws-cli-npm-0.4.86-a717e0f3a8-ea19ecc606.zip/node_modules/@goldstack/utils-aws-cli/",\
+      ["npm:0.4.87", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-aws-cli-npm-0.4.87-7025b0aa31-118e7ae015.zip/node_modules/@goldstack/utils-aws-cli/",\
         "packageDependencies": [\
           ["@aws-sdk/types", "npm:3.975.1"],\
-          ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
-          ["@goldstack/utils-docker", "npm:0.4.54"],\
+          ["@goldstack/infra-aws", "npm:0.4.85"],\
+          ["@goldstack/utils-aws-cli", "npm:0.4.87"],\
+          ["@goldstack/utils-docker", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"]\
+          ["@goldstack/utils-sh", "npm:0.5.53"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1754,12 +1754,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-config", [\
-      ["npm:0.4.54", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-config-npm-0.4.54-11e25364f8-b2858b0b31.zip/node_modules/@goldstack/utils-config/",\
+      ["npm:0.4.55", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-config-npm-0.4.55-aed9f34623-aeea75820f.zip/node_modules/@goldstack/utils-config/",\
         "packageDependencies": [\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
           ["ajv", "npm:6.15.0"],\
           ["handlebars", "npm:4.7.10"]\
         ],\
@@ -1767,12 +1767,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-docker", [\
-      ["npm:0.4.54", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-docker-npm-0.4.54-a57491270a-f8d2c5f7c7.zip/node_modules/@goldstack/utils-docker/",\
+      ["npm:0.4.55", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-docker-npm-0.4.55-1ac0f3b779-78015d3996.zip/node_modules/@goldstack/utils-docker/",\
         "packageDependencies": [\
-          ["@goldstack/utils-docker", "npm:0.4.54"],\
+          ["@goldstack/utils-docker", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"]\
+          ["@goldstack/utils-sh", "npm:0.5.53"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1797,67 +1797,67 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-package", [\
-      ["npm:0.4.56", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-package-npm-0.4.56-c2f5e188e2-3aff01be51.zip/node_modules/@goldstack/utils-package/",\
+      ["npm:0.4.57", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-package-npm-0.4.57-6eda4b3233-c18b463cd4.zip/node_modules/@goldstack/utils-package/",\
         "packageDependencies": [\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
           ["yargs", "npm:17.7.2"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/utils-package-config", [\
-      ["npm:0.4.56", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-package-config-npm-0.4.56-3757a5eed6-ac26cf2973.zip/node_modules/@goldstack/utils-package-config/",\
+      ["npm:0.4.57", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-package-config-npm-0.4.57-08f5c780f2-36dd88edf7.zip/node_modules/@goldstack/utils-package-config/",\
         "packageDependencies": [\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-package-config", "npm:0.4.56"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"]\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-package-config", "npm:0.4.57"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/utils-package-config-embedded", [\
-      ["npm:0.5.57", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-package-config-embedded-npm-0.5.57-df8a74bacd-d3c40e9f34.zip/node_modules/@goldstack/utils-package-config-embedded/",\
+      ["npm:0.5.58", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-package-config-embedded-npm-0.5.58-8e5264b9b4-e30e919e3a.zip/node_modules/@goldstack/utils-package-config-embedded/",\
         "packageDependencies": [\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-package-config-embedded", "npm:0.5.57"]\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-package-config-embedded", "npm:0.5.58"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/utils-s3-deployment", [\
-      ["npm:0.5.90", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-s3-deployment-npm-0.5.90-8a0cc8bdf8-2221b45a9f.zip/node_modules/@goldstack/utils-s3-deployment/",\
+      ["npm:0.5.91", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-s3-deployment-npm-0.5.91-2218972d7e-8c76808a2d.zip/node_modules/@goldstack/utils-s3-deployment/",\
         "packageDependencies": [\
-          ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/utils-aws-cli", "npm:0.4.86"],\
+          ["@goldstack/infra-aws", "npm:0.4.85"],\
+          ["@goldstack/utils-aws-cli", "npm:0.4.87"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
-          ["@goldstack/utils-docker", "npm:0.4.54"],\
-          ["@goldstack/utils-s3-deployment", "npm:0.5.90"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"]\
+          ["@goldstack/utils-docker", "npm:0.4.55"],\
+          ["@goldstack/utils-s3-deployment", "npm:0.5.91"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/utils-sh", [\
-      ["npm:0.5.52", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-sh-npm-0.5.52-d750134e66-27f94dd583.zip/node_modules/@goldstack/utils-sh/",\
+      ["npm:0.5.53", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-sh-npm-0.5.53-b1bf34e244-666615098d.zip/node_modules/@goldstack/utils-sh/",\
         "packageDependencies": [\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
           ["archiver", "npm:5.3.1"],\
           ["cross-spawn", "npm:7.1.2"],\
           ["fs-extra", "npm:11.2.0"],\
-          ["glob", "npm:14.0.8"],\
+          ["glob", "npm:15.0.21"],\
           ["rimraf", "npm:6.1.2"],\
           ["which", "npm:2.0.2"],\
           ["yauzl", "npm:2.10.0"]\
@@ -1866,17 +1866,17 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform", [\
-      ["npm:0.4.107", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.107-fc7084fc4d-9cccd4227a.zip/node_modules/@goldstack/utils-terraform/",\
+      ["npm:0.4.108", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-npm-0.4.108-e8d4d66639-bf917b6962.zip/node_modules/@goldstack/utils-terraform/",\
         "packageDependencies": [\
-          ["@goldstack/infra", "npm:0.4.54"],\
-          ["@goldstack/infra-aws", "npm:0.4.84"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
-          ["@goldstack/utils-docker", "npm:0.4.54"],\
+          ["@goldstack/infra", "npm:0.4.55"],\
+          ["@goldstack/infra-aws", "npm:0.4.85"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
+          ["@goldstack/utils-docker", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.107"],\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
+          ["@goldstack/utils-terraform", "npm:0.4.108"],\
           ["dotenv", "npm:17.3.1"],\
           ["json-stable-stringify", "npm:1.0.1"],\
           ["yargs", "npm:17.7.2"]\
@@ -1885,36 +1885,36 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@goldstack/utils-terraform-aws", [\
-      ["npm:0.4.112", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.112-2d33ee5728-09c251f2dc.zip/node_modules/@goldstack/utils-terraform-aws/",\
+      ["npm:0.4.113", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-aws-npm-0.4.113-f1434eba03-26c786fc0d.zip/node_modules/@goldstack/utils-terraform-aws/",\
         "packageDependencies": [\
           ["@aws-sdk/client-dynamodb", "npm:3.1175.0"],\
           ["@aws-sdk/client-s3", "npm:3.1175.0"],\
           ["@aws-sdk/types", "npm:3.975.1"],\
-          ["@goldstack/infra-aws", "npm:0.4.84"],\
+          ["@goldstack/infra-aws", "npm:0.4.85"],\
           ["@goldstack/utils-cli", "npm:0.3.41"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.107"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.112"]\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
+          ["@goldstack/utils-terraform", "npm:0.4.108"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.113"]\
         ],\
         "linkType": "HARD"\
       }]\
     ]],\
     ["@goldstack/utils-terraform-hetzner", [\
-      ["npm:0.1.91", {\
-        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-hetzner-npm-0.1.91-187c627076-57bc357688.zip/node_modules/@goldstack/utils-terraform-hetzner/",\
+      ["npm:0.1.92", {\
+        "packageLocation": "./.yarn/cache/@goldstack-utils-terraform-hetzner-npm-0.1.92-ef5ee8f7c6-9c0ce23561.zip/node_modules/@goldstack/utils-terraform-hetzner/",\
         "packageDependencies": [\
-          ["@goldstack/infra-hetzner", "npm:0.1.53"],\
-          ["@goldstack/utils-config", "npm:0.4.54"],\
+          ["@goldstack/infra-hetzner", "npm:0.1.54"],\
+          ["@goldstack/utils-config", "npm:0.4.55"],\
           ["@goldstack/utils-log", "npm:0.3.44"],\
-          ["@goldstack/utils-package", "npm:0.4.56"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
-          ["@goldstack/utils-terraform", "npm:0.4.107"],\
-          ["@goldstack/utils-terraform-aws", "npm:0.4.112"],\
-          ["@goldstack/utils-terraform-hetzner", "npm:0.1.91"]\
+          ["@goldstack/utils-package", "npm:0.4.57"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
+          ["@goldstack/utils-terraform", "npm:0.4.108"],\
+          ["@goldstack/utils-terraform-aws", "npm:0.4.113"],\
+          ["@goldstack/utils-terraform-hetzner", "npm:0.1.92"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1966,10 +1966,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["@isaacs/nonrecursive-glob-match", [\
-      ["npm:1.1.0", {\
-        "packageLocation": "./.yarn/cache/@isaacs-nonrecursive-glob-match-npm-1.1.0-93d6912161-ef0e63803b.zip/node_modules/@isaacs/nonrecursive-glob-match/",\
+      ["npm:1.1.15", {\
+        "packageLocation": "./.yarn/cache/@isaacs-nonrecursive-glob-match-npm-1.1.15-86b9525ead-794fdc3597.zip/node_modules/@isaacs/nonrecursive-glob-match/",\
         "packageDependencies": [\
-          ["@isaacs/nonrecursive-glob-match", "npm:1.1.0"]\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.15"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -1982,7 +1982,7 @@ const RAW_RUNTIME_STATE =
           ["camelcase", "npm:5.3.1"],\
           ["find-up", "npm:4.1.0"],\
           ["get-package-type", "npm:0.1.0"],\
-          ["js-yaml", "npm:3.15.2"],\
+          ["js-yaml", "npm:3.15.3"],\
           ["resolve-from", "npm:5.0.0"]\
         ],\
         "linkType": "HARD"\
@@ -3865,6 +3865,14 @@ const RAW_RUNTIME_STATE =
           ["brace-expansion", "npm:5.0.12"]\
         ],\
         "linkType": "HARD"\
+      }],\
+      ["npm:5.1.6", {\
+        "packageLocation": "./.yarn/cache/brace-expansion-npm-5.1.6-6590db06a6-866be7cd4f.zip/node_modules/brace-expansion/",\
+        "packageDependencies": [\
+          ["balanced-match", "npm:4.0.4"],\
+          ["brace-expansion", "npm:5.1.6"]\
+        ],\
+        "linkType": "HARD"\
       }]\
     ]],\
     ["braces", [\
@@ -5068,13 +5076,12 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:14.0.8", {\
-        "packageLocation": "./.yarn/cache/glob-npm-14.0.8-dd4804e0da-a6723352d1.zip/node_modules/glob/",\
+      ["npm:15.0.21", {\
+        "packageLocation": "./.yarn/cache/glob-npm-15.0.21-190a015004-ca899fef6a.zip/node_modules/glob/",\
         "packageDependencies": [\
-          ["glob", "npm:14.0.8"],\
-          ["minimatch", "npm:11.0.10"],\
-          ["minipass", "npm:7.1.3"],\
-          ["path-scurry", "npm:3.0.0"]\
+          ["glob", "npm:15.0.21"],\
+          ["minimatch", "npm:11.0.33"],\
+          ["path-scurry", "npm:4.1.8"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -5157,7 +5164,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./.yarn/cache/gray-matter-npm-4.0.3-852ae4f34c-9a8f146a7a.zip/node_modules/gray-matter/",\
         "packageDependencies": [\
           ["gray-matter", "npm:4.0.3"],\
-          ["js-yaml", "npm:3.15.2"],\
+          ["js-yaml", "npm:3.15.3"],\
           ["kind-of", "npm:6.0.3"],\
           ["section-matter", "npm:1.0.0"],\
           ["strip-bom-string", "npm:1.0.0"]\
@@ -5259,9 +5266,9 @@ const RAW_RUNTIME_STATE =
       ["workspace:packages/hetzner-vps-1", {\
         "packageLocation": "./packages/hetzner-vps-1/",\
         "packageDependencies": [\
-          ["@goldstack/template-hetzner-vps", "npm:0.1.94"],\
-          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.103"],\
-          ["@goldstack/utils-sh", "npm:0.5.52"],\
+          ["@goldstack/template-hetzner-vps", "npm:0.1.95"],\
+          ["@goldstack/template-hetzner-vps-cli", "npm:0.1.104"],\
+          ["@goldstack/utils-sh", "npm:0.5.53"],\
           ["@swc/core", "virtual:597045c1efe9d47bfbc154a42154773943e2d27cd2f7c6b6589d9ac6b9de7889616fd93ed452da5dec67eb71a3c2f696407bc4821b4030d0d0ae4764dcf8a120#npm:1.16.30"],\
           ["@swc/jest", "virtual:597045c1efe9d47bfbc154a42154773943e2d27cd2f7c6b6589d9ac6b9de7889616fd93ed452da5dec67eb71a3c2f696407bc4821b4030d0d0ae4764dcf8a120#npm:0.2.39"],\
           ["@types/jest", "npm:30.0.0"],\
@@ -6213,12 +6220,12 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["js-yaml", [\
-      ["npm:3.15.2", {\
-        "packageLocation": "./.yarn/cache/js-yaml-npm-3.15.2-ed3413b0f7-320b5471c1.zip/node_modules/js-yaml/",\
+      ["npm:3.15.3", {\
+        "packageLocation": "./.yarn/cache/js-yaml-npm-3.15.3-10ce2638ce-991d492049.zip/node_modules/js-yaml/",\
         "packageDependencies": [\
           ["argparse", "npm:1.0.10"],\
           ["esprima", "npm:4.0.1"],\
-          ["js-yaml", "npm:3.15.2"]\
+          ["js-yaml", "npm:3.15.3"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -6584,9 +6591,18 @@ const RAW_RUNTIME_STATE =
       ["npm:11.0.10", {\
         "packageLocation": "./.yarn/cache/minimatch-npm-11.0.10-0c4cfb243c-1729832b0d.zip/node_modules/minimatch/",\
         "packageDependencies": [\
-          ["@isaacs/nonrecursive-glob-match", "npm:1.1.0"],\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.15"],\
           ["brace-expansion", "npm:5.0.12"],\
           ["minimatch", "npm:11.0.10"]\
+        ],\
+        "linkType": "HARD"\
+      }],\
+      ["npm:11.0.33", {\
+        "packageLocation": "./.yarn/cache/minimatch-npm-11.0.33-99bcfbac98-8adc54a617.zip/node_modules/minimatch/",\
+        "packageDependencies": [\
+          ["@isaacs/nonrecursive-glob-match", "npm:1.1.15"],\
+          ["brace-expansion", "npm:5.1.6"],\
+          ["minimatch", "npm:11.0.33"]\
         ],\
         "linkType": "HARD"\
       }],\
@@ -7012,12 +7028,10 @@ const RAW_RUNTIME_STATE =
         ],\
         "linkType": "HARD"\
       }],\
-      ["npm:3.0.0", {\
-        "packageLocation": "./.yarn/cache/path-scurry-npm-3.0.0-f3b9fa0e0d-2b70c2ddf6.zip/node_modules/path-scurry/",\
+      ["npm:4.1.8", {\
+        "packageLocation": "./.yarn/cache/path-scurry-npm-4.1.8-6a9ce5df7f-18b09199bf.zip/node_modules/path-scurry/",\
         "packageDependencies": [\
-          ["lru-cache", "npm:11.0.2"],\
-          ["minipass", "npm:7.1.2"],\
-          ["path-scurry", "npm:3.0.0"]\
+          ["path-scurry", "npm:4.1.8"]\
         ],\
         "linkType": "HARD"\
       }]\
@@ -7215,7 +7229,7 @@ const RAW_RUNTIME_STATE =
         "packageLocation": "./",\
         "packageDependencies": [\
           ["@biomejs/biome", "npm:2.3.5"],\
-          ["@goldstack/nodemonx", "npm:0.4.54"],\
+          ["@goldstack/nodemonx", "npm:0.4.55"],\
           ["@goldstack/utils-typescript-references", "npm:0.3.40"],\
           ["@types/jest", "npm:30.0.0"],\
           ["@types/node", "npm:25.0.3"],\
